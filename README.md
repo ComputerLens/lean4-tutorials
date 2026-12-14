@@ -12,10 +12,12 @@ Lean 4 is both a functional programming language and an interactive theorem prov
 |---|---|---|
 | [Episode 01](ep01) | Introduction to Lean 4 | Programming, theorem proving, and detecting false mathematical claims |
 | [Episode 02](ep02) | Install Lean 4 on Ubuntu & Arch Linux | Install Elan, Lean, Lake, and VS Code; create a project and check a theorem |
+| [Episode 03](ep03) | Your First Code and Proof Goals | Evaluate expressions, check types, write a function, and watch proof goals split and close in the Infoview |
 
 ## What We Will Learn
 
 - Lean 4 programming fundamentals
+- Reading proof goals in the Infoview
 - Mathematical propositions and proofs
 - Tactics and automated proof checking
 - Formal verification
